@@ -3890,7 +3890,10 @@ where the library is absent.
   is on. Takes effect on **Apply**: a LimeSuite stream is bound to its channel
   when it is created.
 - **Sample rate** — 1 to 40 Msps. The board's real limits are read from it when
-  it opens; this list is the useful subset.
+  it opens; this list is the useful subset. A **LimeSDR Mini** is offered its own
+  lower list, down to 100 ksps, because its USB link cannot sustain 1 Msps on
+  *transmit* — it underruns, and the lower rates are what clear it. Receive is
+  unaffected at any rate.
 - **Receive gain** — one combined figure, 0–73 dB, which LimeSuite distributes
   across the LNA, the TIA and the PGA itself. It takes whole decibels, so a
   slider left between two of them is a radio at the lower one, and the panel

@@ -17,6 +17,13 @@ assigned one — the centre of the two tones — and a receiver in upper sideban
 has to sit below it to put them at 1615 and 1785 Hz. That arithmetic is done
 for you, and the readout still says where the signal is.
 
+**A dial that is a little off still decodes.** The receiver tracks the tones
+itself, so a readout a few hundred hertz out — a rig that will not set exactly,
+or one of the tuning figures that rounds differently in different publications —
+is pulled in over the first second or so instead of returning nothing. It is not
+a reason to be careless: a mistuned signal still carries more errors than a
+clean one, and past about ±350 Hz the pull-in gives up.
+
 **What you see.** Two panes:
 
 - **MESSAGES** — one entry per message, newest first, headed by the four
